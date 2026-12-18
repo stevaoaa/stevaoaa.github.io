@@ -8,7 +8,7 @@ I'm a Senior Software Engineer and software testing specialist with a Ph.D. in C
 ## Today
 
 - **Senior Software Engineer** (remote, since 2026). I'm the technical lead on the SOC 2 compliance effort: hardening AWS infrastructure, setting up security monitoring (GuardDuty, Security Hub, CloudTrail, AWS Config), managing vulnerabilities, and writing security policies. I also do backend development with TypeScript/NestJS.
-- **Tech Lead** (remote, since 2022). I lead a development team building large-scale public-sector platforms for education and culture. The work covers AWS-based microservices, large-scale data processing, and quality engineering. I joined the organization as a Senior Test Engineer before moving into the tech lead role.
+- **Tech Lead** (remote, since 2024). I lead a development team building large-scale public-sector platforms for education and culture. The work covers AWS-based microservices, large-scale data processing, and quality engineering. I joined the organization in 2022 as a Senior Test Engineer before moving into the tech lead role.
 
 ## Background
 
